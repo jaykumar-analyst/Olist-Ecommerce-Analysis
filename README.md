@@ -57,11 +57,11 @@ The original Excel Binary Workbook (`.xlsb`) is approximately 120.34 MB. It is n
 
 The original workbook is kept separately to preserve its PivotTables, caches, and dashboard interactivity.
 
-### Dashboard Preview
+### Dashboard preview
 
-![Olist Excel dashboard screenshot](https://github.com/jaykumar-analyst/jaykumar-analyst/blob/main/projects/Olist-Ecommerce-Analysis/images/Screenshot%202026-12-09%20112831.png)
+![Olist Excel dashboard screenshot](images/Screenshot%202026-12-09%20112831.png)
 
-[View the dashboard screenshot](https://github.com/jaykumar-analyst/jaykumar-analyst/blob/main/projects/Olist-Ecommerce-Analysis/images/Screenshot%202026-12-09%20112831.png).
+[Open the dashboard screenshot](images/Screenshot%202026-12-09%20112831.png).
 
 ## Repository contents
 
