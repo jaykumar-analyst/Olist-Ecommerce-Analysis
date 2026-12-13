@@ -1,32 +1,37 @@
-# Olist E-commerce Analysis (Excel)
+# Olist E-commerce Data Analysis | Microsoft Excel
 
-An e-commerce data analysis project using Microsoft Excel. The workbook contains source-data worksheets, analysis worksheets, PivotTable-based summaries, and an Excel KPI dashboard. This project does not include a Power BI dashboard.
+An end-to-end e-commerce data analysis project using Microsoft Excel to explore order activity, customer behavior, product categories, seller performance, payments, reviews, and delivery performance.
 
-## Project overview
+## Project Overview
 
-This project explores the Olist Brazilian e-commerce dataset to review order activity, customers, products, sellers, payments, reviews, sales patterns, and delivery performance.
+The project uses the Brazilian Olist e-commerce dataset to organize business data, build PivotTable summaries, calculate key performance indicators (KPIs), and present findings through an Excel dashboard.
 
-## Tools
+**Tools:** Microsoft Excel, Power Query, PivotTables, PivotCharts
 
-- Microsoft Excel
-- PivotTables and PivotCharts
-- Excel dashboard reporting
+## Analysis Workflow
 
-## Workbook structure
+1. **Data preparation:** Imported and organized the source tables in Excel / Power Query.
+2. **Data understanding:** Reviewed the available order, customer, product, seller, payment, review, and location data.
+3. **Analysis:** Built PivotTables to summarize sales, payment methods, product categories, customer activity, reviews, and delivery performance.
+4. **KPI reporting:** Collected key metrics for the dashboard.
+5. **Visualization:** Presented key measures and business patterns in an Excel dashboard.
+6. **Insights:** Summarized the main findings to support business discussion.
 
-The workbook includes worksheets for:
-- Orders, customers, order items, products, sellers, payments, reviews, and geolocation
-- Sales and customer analysis
-- Seller performance and top sellers
-- Payment installment distribution and payment analysis
-- Product and category analysis
-- Sales by state and monthly sales
-- Review scores and delivery-time analysis
-- KPI Dashboard
+## Dataset Tables
 
-## Key KPI results
+The workbook analysis covers these source tables:
 
-The following values were recorded during the project review:
+- Customers
+- Orders
+- Order Items
+- Payments
+- Reviews
+- Products
+- Sellers
+- Geolocation
+- Product Category Translation
+
+## Key Performance Indicators
 
 | KPI | Result |
 |---|---:|
@@ -37,49 +42,54 @@ The following values were recorded during the project review:
 | Average review score | 4.09 |
 | Average delivery days | 12.09 |
 
-**Validation note:** Delivery-duration validation was marked as `not_checked`. The average delivery-days figure is presented as a workbook-reported KPI, not as an independently validated metric.
+*The 12.09-day delivery figure is reported by the workbook; its calculation has not been independently validated.*
 
-## Key business insights
+## Key Business Insights
 
-1. **Credit cards lead payment value:** R$12,542,084.19 out of R$16,008,872.12 total payment value (78.3%) in the payment PivotTable.
-2. **Five-star reviews are the largest review group:** 57,328 out of 99,224 reviews (57.8%).
-3. **São Paulo leads the state sales summary:** R$5,202,955.05 in item price, or 43.5% of the state-summary total.
+1. **Credit cards account for the largest payment value:** R$12,542,084.19 of R$16,008,872.12 total payment value (78.3%) in the payment PivotTable.
+2. **Five-star reviews are the largest review group:** 57,328 of 99,224 reviews (57.8%).
+3. **São Paulo leads the state sales summary:** R$5,202,955.05 in item price, representing 43.5% of that PivotTable's total.
 4. **Health & beauty is the top category** in the category sales PivotTable, with R$1,258,681.34 in item price.
-5. **Average delivery time:** 12.09 days as reported by the workbook; this metric has not been independently validated.
+5. **Average delivery time is reported as 12.09 days** in the workbook's delivery analysis; this value still requires validation.
 
-These are descriptive findings from the workbook and do not establish causation. State and category figures come from separate PivotTable summaries and their totals should not be compared directly. See [detailed KPI and insight notes](docs/insights-summary.md).
+These findings describe the workbook's summarized data. They do not demonstrate causation. State and category results come from separate PivotTable summaries and should not be compared as if they shared the same total.
 
-## Dashboard
+[Read the detailed KPI and insight notes](docs/insights-summary.md).
 
-The project dashboard was created in Microsoft Excel, not Power BI.
+## Excel Dashboard Preview
 
-The original Excel Binary Workbook (`.xlsb`) is approximately 120.34 MB. It is not included in this GitHub project because it exceeds GitHub's regular 100 MB per-file limit.
+The dashboard was created in Microsoft Excel. This repository does not contain a Power BI dashboard.
 
-The original workbook is kept separately to preserve its PivotTables, caches, and dashboard interactivity.
-
-### Dashboard preview
-
-![Olist Excel dashboard screenshot](images/Screenshot%202026-12-09%20112831.png)
+![Olist Excel dashboard preview](images/Screenshot%202026-12-09%20112831.png)
 
 [Open the dashboard screenshot](images/Screenshot%202026-12-09%20112831.png).
 
-## Repository contents
+## Workbook Contents and Repository Files
 
-- `README.md` — project overview, KPI summary, business insights, and dashboard preview
-- `docs/insights-summary.md` — recorded KPI and analysis notes
-- `images/` — dashboard screenshot
+The Excel workbook contains worksheets for source tables, analysis summaries, PivotTables / PivotCharts, and the KPI dashboard.
 
-## Analysis areas
+| Repository item | Description |
+|---|---|
+| `README.md` | Project overview, KPIs, insights, and dashboard preview |
+| `docs/insights-summary.md` | Detailed KPI and analysis notes |
+| `images/` | Dashboard screenshot |
 
-- Sales analysis
-- Customer sales analysis
-- Seller performance
-- Payment and installment analysis
-- Product and category sales
-- State-wise and monthly sales
-- Review score analysis
-- Delivery-time analysis
+## Large Workbook Note
+
+The original Excel Binary Workbook (`.xlsb`) is approximately 120.34 MB and is maintained separately rather than committed to GitHub because it exceeds GitHub's regular 100 MB per-file limit. The workbook is needed for the original PivotTables, cached data, and interactive dashboard experience.
+
+The repository therefore provides the project documentation and dashboard preview, not the full interactive workbook. The workbook's source dataset and redistribution terms should be checked before sharing the file publicly.
+
+## What This Project Demonstrates
+
+- Preparing and organizing multi-table business data
+- Building PivotTables and PivotCharts
+- Calculating and presenting business KPIs
+- Analyzing sales, customers, products, payments, reviews, and delivery
+- Communicating descriptive findings through an Excel dashboard
 
 ## Author
 
-Jaykumar Patel — [GitHub profile](https://github.com/jaykumar-analyst)
+**Jaykumar Patel**  
+Aspiring Data Analyst  
+[GitHub Profile](https://github.com/jaykumar-analyst)
