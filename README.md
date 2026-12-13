@@ -59,9 +59,9 @@ The original workbook is kept separately to preserve its PivotTables, caches, an
 
 ### Dashboard Preview
 
-![Olist Excel dashboard screenshot](images/Screenshot%202026-12-09%20112831.png)
+![Olist Excel dashboard screenshot](https://github.com/jaykumar-analyst/jaykumar-analyst/blob/main/projects/Olist-Ecommerce-Analysis/images/Screenshot%202026-12-09%20112831.png)
 
-[View the dashboard screenshot](images/Screenshot%202026-12-09%20112831.png).
+[View the dashboard screenshot](https://github.com/jaykumar-analyst/jaykumar-analyst/blob/main/projects/Olist-Ecommerce-Analysis/images/Screenshot%202026-12-09%20112831.png).
 
 ## Repository contents
 
