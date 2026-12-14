@@ -4,7 +4,7 @@ An end-to-end e-commerce data analysis project using Microsoft Excel to explore 
 
 ## Project Overview
 
-The project uses the Brazilian Olist e-commerce dataset to organize business data, build PivotTable summaries, calculate key performance indicators (KPIs), and present findings through an Excel dashboard.
+The project uses the [Brazilian E-Commerce Public Dataset by Olist on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) to organize business data, build PivotTable summaries, calculate key performance indicators (KPIs), and present findings through an Excel dashboard. Attribute the dataset to Olist and follow its CC BY-NC-SA 4.0 licence terms; the dataset is anonymized real commercial data, not synthetic.
 
 **Tools:** Microsoft Excel, Power Query, PivotTables, PivotCharts
 
@@ -17,7 +17,7 @@ The project uses the Brazilian Olist e-commerce dataset to organize business dat
 5. **Visualization:** Presented key measures and business patterns in an Excel dashboard.
 6. **Insights:** Summarized the main findings to support business discussion.
 
-## Dataset Tables
+**Dataset attribution and licence:** Olist, *Brazilian E-Commerce Public Dataset by Olist*, Kaggle. [Dataset page](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Licence: CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike).\n\n## Dataset Tables
 
 The workbook analysis covers these source tables:
 
