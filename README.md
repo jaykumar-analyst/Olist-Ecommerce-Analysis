@@ -17,7 +17,9 @@ The project uses the [Brazilian E-Commerce Public Dataset by Olist on Kaggle](ht
 5. **Visualization:** Presented key measures and business patterns in an Excel dashboard.
 6. **Insights:** Summarized the main findings to support business discussion.
 
-**Dataset attribution and licence:** Olist, *Brazilian E-Commerce Public Dataset by Olist*, Kaggle. [Dataset page](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Licence: CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike).\n\n## Dataset Tables
+**Dataset attribution and licence:** Olist, *Brazilian E-Commerce Public Dataset by Olist*, Kaggle. [Dataset page](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Licence: CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike).
+
+## Dataset Tables
 
 The workbook analysis covers these source tables:
 
