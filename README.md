@@ -38,11 +38,11 @@ The workbook analysis covers these source tables:
 | Unique orders | 99,441 |
 | Unique customers | 96,096 |
 | Unique products | 32,951 |
-| Average product sales per order | 137.75 |
+| Average product sales per order (workbook-reported) | 137.75 |
 | Average review score | 4.09 |
 | Average delivery days | 12.09 |
 
-*The 12.09-day delivery figure is reported by the workbook; its calculation has not been independently validated.*
+*The 12.09-day delivery figure is reported by the workbook; its calculation has not been independently validated. The 137.75 average product-sales metric is also copied from the workbook; its exact formula and currency unit are not documented in this repository, so it should be treated as a workbook-reported figure rather than an independently reproducible KPI.*
 
 ## Key Business Insights
 
