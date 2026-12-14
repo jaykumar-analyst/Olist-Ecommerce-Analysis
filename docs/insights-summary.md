@@ -11,13 +11,13 @@
 | Average review score | 4.09 |
 | Average delivery days | 12.09 |
 
-## Verified business insights
+## Workbook-reported business insights
 
 1. **Credit cards are the largest payment method by payment value.** The payment pivot reports R$12,542,084.19 for credit cards out of R$16,008,872.12 total payment value (78.3%).
 2. **Five-star reviews are the largest review group.** The review pivot reports 57,328 five-star reviews out of 99,224 reviews (57.8%).
 3. **São Paulo (SP) leads the state sales summary.** Its sum of item price is R$5,202,955.05 out of R$11,949,880.06 in that pivot (43.5%).
 4. **Health & beauty is the top category in the category sales pivot.** Its sum of item price is R$1,258,681.34, the highest category value shown.
-5. **Average delivery time is 12.09 days** in the workbook's delivery analysis.
+5. **Average delivery time is reported as 12.09 days** in the workbook's delivery analysis; this figure has not been independently validated.
 
 ## Validation and interpretation notes
 
